@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Website</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #2196F3;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>I am a Future Software Developer 🚀</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+         <a href="#section">Section</a>
+    </nav>
+
+    <section id="home" class="card">
+        <h2>🏠 Home</h2>
+        <p>Hello! Welcome to my personal website.</p>
+    </section>
+
+    <section id="about" class="card">
+        <h2>👤 About Me</h2>
+        <p>My name is Bright obiima micheal.</p>
+        <p>I am in SS2 and learning programming.</p>
+        <p>I love technology and building apps.</p>
+        <p>I am 13 years old.</p>
+        <p>I live in road 13 agip estate portharcourt rivers state.</p>
+    </section>
+
+    <section id="skills" class="card">
+        <h2>💻 My Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Game Development</li>
+             
+        </ul><!DOCTYPE html>
+<html>
+<head>
+    <title>Guess Game</title>
+</head>
+
+<body>
+
+    <h2>🎮 Guess The Number (1 - 10)</h2>
+
+    <p>I am thinking of a number between 1 and 10.</p>
+
+    <input type="number" id="guess" placeholder="Enter your guess">
+
+    <br><br>
+
+    <button onclick="checkGuess()">Guess</button>
+    <button onclick="restart()">Restart</button>
+
+    <h3 id="message"></h3>
+
+    <script>
+
+        let secret = Math.floor(Math.random() * 10) + 1;
+
+        function checkGuess() {
+
+            let userGuess = Number(document.getElementById("guess").value);
+
+            if (userGuess === secret) {
+                document.getElementById("message").innerText =
+                "🎉 Correct! You win!";
+            }
+
+            else if (userGuess > secret) {
+                document.getElementById("message").innerText =
+                "❌ Too high! Try again.";
+            }
+
+            else if (userGuess < secret) {
+                document.getElementById("message").innerText =
+                "❌ Too low! Try again.";
+            }
+
+            else {
+                document.getElementById("message").innerText =
+                "⚠️ Enter a number!";
+            }
+        }
+
+
+        function restart() {
+            secret = Math.floor(Math.random() * 10) + 1;
+
+            document.getElementById("guess").value = "";
+            document.getElementById("message").innerText = "";
+        }
+
+    </script>
+
+</body>
+</html>
+    </section>
+
+    <section id="contact" class="card">
+        <h2>📞 Contact Me</h2>
+        <p>Email:ebuka.berry247@gmail.com </p>
+        <p>Phone: 08110721185</p>
+    </section>
+
+    <footer>
+        <p>© 2026 My Website | Built by Me 😄</p>
+    </footer>
+
+</body>
+</html>
